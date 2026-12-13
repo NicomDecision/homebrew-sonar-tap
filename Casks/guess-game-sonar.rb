@@ -1,6 +1,6 @@
 cask "guess-game-sonar" do
-  version "0.2.13"
-  sha256 "2d886ffbb9130d6fd67a80c3e52173f9ac987451fb9d3f0642bc9ec1588e8ec6"
+  version "0.2.14"
+  sha256 "3399c167f7b7e52f7fd2cb6e92c0e2d7125f7962293ec884b075a6721f874009"
 
   url "https://github.com/NicomDecision/guess-game-sonar/releases/download/v#{version}/guess-game-sonar-macos.zip"
   name "Sonar: Guess the Number"
