@@ -1,6 +1,6 @@
 cask "guess-game-sonar" do
-  version "0.2.17"
-  sha256 "ed9fd433f383f7dabe5a2fe4c55181678ea1b4fea6372a1afde07d61c572e68e"
+  version "0.2.18"
+  sha256 "a3d81e85290fe47f2187e59e52c89b3667f412d93b31ebe0ae6ee5497cbd2cf1"
 
   # The release ships an Apple Silicon binary only.
   depends_on arch: :arm64
