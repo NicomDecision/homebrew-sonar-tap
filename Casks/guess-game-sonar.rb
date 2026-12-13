@@ -1,11 +1,18 @@
 cask "guess-game-sonar" do
-  version "0.2.8"
-  sha256 "7fc5eeb5ae4660ccfecf3e2157488940129c227049b60fbaf717bbcf0c1d5426"
+  version "0.2.11"
+  sha256 "d571f1423b16a2b331a8279afcc6d0bb1fcc7124830982fe1459915f09aa64f5"
 
-  url "https://github.com/NicomDecision/guess-game-sonar/releases/download/v#{version}/guess-game-sonar-macos"
-  name "GuessGameSonar"
+  url "https://github.com/NicomDecision/guess-game-sonar/releases/download/v#{version}/guess-game-sonar-macos.zip"
+  name "Sonar: Guess the Number"
   desc "Number-guessing game with GPUI desktop and Ratatui terminal interfaces"
   homepage "https://github.com/NicomDecision/guess-game-sonar"
 
-  binary "guess-game-sonar-macos", target: "guess-game-sonar"
+  app "Sonar - Guess the Number.app"
+  binary "#{appdir}/Sonar - Guess the Number.app/Contents/MacOS/guess-game-sonar", target: "guess-game-sonar"
+
+  caveats <<~EOS
+    This build is not signed or notarized, so macOS Gatekeeper may block the
+    first launch. If that happens, clear the quarantine flag and retry:
+      xattr -dr com.apple.quarantine "/Applications/Sonar - Guess the Number.app"
+  EOS
 end
